@@ -251,3 +251,27 @@ footer {
     background: var(--primary);
     color: white;
 }
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
+    
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero h1 {
+        font-size: 24px;
+    }
+    
+    .logo-area {
+        justify-content: center;
+    }
+}
