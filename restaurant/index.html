@@ -95,6 +95,23 @@
         <p>&copy; 2026 Thai Man Restaurant. All Rights Reserved.</p>
         <p>ஆரோக்கியத்தின் முதல் படி</p>
     </footer>
+<script>
+let lastScroll = 0;
+const navbar = document.querySelector('.navbar');
 
+window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset;
+    
+    if (currentScroll > lastScroll && currentScroll > 100) {
+        navbar.style.transform = 'translateY(-100%)';
+        navbar.style.transition = '0.3s ease';
+    } else {
+        navbar.style.transform = 'translateY(0)';
+        navbar.style.transition = '0.3s ease';
+    }
+    
+    lastScroll = currentScroll;
+});
+</script>
 </body>
 </html>
